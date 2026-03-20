@@ -1,0 +1,280 @@
+category,domain,skill,composite_score
+Accountant,Finance,accounting,0.720715
+Accountant,Finance,excel,0.575376
+Accountant,Finance,financial reporting,0.48152
+Accountant,Finance,compliance,0.111606
+Accountant,Finance,gaap,0.06765
+Accountant,Finance,cpa,0.066707
+Accountant,Finance,cost analysis,0.056231
+Accountant,Finance,financial statement,0.044809
+Accountant,Finance,fp a,0.042738
+Accountant,Finance,audit,0.030831
+Accountant,Finance,financial adviser,0.023928
+Accountant,Finance,journal entries,0.020813
+Accountant,Finance,motivation,0.018915
+Accountant,Finance,grant accounting,0.015983
+Accountant,Finance,gaap standards,0.015798
+Accountant,Finance,financial statements,0.01321
+Accountant,Finance,capital cashflow,0.013135
+Accountant,Finance,internal control,0.01131
+Accountant,Finance,cost allocation,0.007232
+Data Analyst,IT,python,0.615812
+Data Analyst,IT,excel,0.575376
+Data Analyst,IT,statistics,0.161682
+Data Analyst,IT,visualization,0.159123
+Data Analyst,IT,structured query language,0.150487
+Data Analyst,IT,business analysis,0.120126
+Data Analyst,IT,power bi,0.106725
+Data Analyst,IT,tableau,0.087968
+Data Analyst,IT,data mining,0.063922
+Data Analyst,IT,data model,0.042539
+Data Analyst,IT,data cleansing,0.023105
+Data Analyst,IT,process management,0.022299
+Data Analyst,IT,requirements design,0.019098
+Data Analyst,IT,extract transform load,0.018365
+Data Analyst,IT,uml,0.014724
+Data Analyst,IT,bpmn,0.007162
+Data Engineer,IT,python,0.615812
+Data Engineer,IT,java,0.390992
+Data Engineer,IT,azure,0.229764
+Data Engineer,IT,security,0.223564
+Data Engineer,IT,structured query language,0.150487
+Data Engineer,IT,big data,0.139992
+Data Engineer,IT,data structure,0.132627
+Data Engineer,IT,spark,0.063606
+Data Engineer,IT,hadoop,0.062924
+Data Engineer,IT,amazon web services,0.050464
+Data Engineer,IT,data governance,0.048291
+Data Engineer,IT,data model,0.042539
+Data Engineer,IT,kafka,0.027592
+Data Engineer,IT,data lakes,0.02275
+Data Engineer,IT,extract transform load,0.018365
+Data Engineer,IT,data warehouse,0.016112
+Data Engineer,IT,postgresql,0.015844
+Data Engineer,IT,scala,0.01536
+Data Engineer,IT,data pipelines,0.014716
+Data Engineer,IT,mapreduce,0.013186
+Data Engineer,IT,non relational database,0.01167
+Data Scientist,IT,python,0.615812
+Data Scientist,IT,machine learning,0.225522
+Data Scientist,IT,data science,0.185189
+Data Scientist,IT,statistics,0.161682
+Data Scientist,IT,visualization,0.159123
+Data Scientist,IT,structured query language,0.150487
+Data Scientist,IT,big data,0.139992
+Data Scientist,IT,deep learning,0.124979
+Data Scientist,IT,spark,0.063606
+Data Scientist,IT,hadoop,0.062924
+Data Scientist,IT,research methods,0.057125
+Data Scientist,IT,amazon web services,0.050464
+Data Scientist,IT,regression,0.046435
+Data Scientist,IT,predictive modeling,0.030144
+Data Scientist,IT,business acumen,0.020213
+Data Scientist,IT,statistical software,0.01891
+Data Scientist,IT,hive,0.012797
+Data Scientist,IT,data integrity,0.008305
+Data Scientist,IT,publications,0.007162
+Data Scientist,IT,prepare data,0.00686
+Data Scientist,IT,stakeholdermanagement,0.006796
+Data Scientist,IT,transparency,0.006221
+Data Scientist,IT,pig,0.006221
+Data Scientist,IT,data engineer,0.00472
+Data Scientist,IT,time series,0.001881
+DevOps / Cloud Engineer,IT,python,0.615812
+DevOps / Cloud Engineer,IT,linux,0.409541
+DevOps / Cloud Engineer,IT,automation,0.386699
+DevOps / Cloud Engineer,IT,git,0.334606
+DevOps / Cloud Engineer,IT,docker,0.295623
+DevOps / Cloud Engineer,IT,kubernetes,0.259189
+DevOps / Cloud Engineer,IT,azure,0.229764
+DevOps / Cloud Engineer,IT,security,0.223564
+DevOps / Cloud Engineer,IT,jenkins,0.107708
+DevOps / Cloud Engineer,IT,terraform,0.10575
+DevOps / Cloud Engineer,IT,google cloud,0.099288
+DevOps / Cloud Engineer,IT,ansible,0.091747
+DevOps / Cloud Engineer,IT,monitoring,0.091586
+DevOps / Cloud Engineer,IT,troubleshooting,0.084446
+DevOps / Cloud Engineer,IT,build automation,0.081051
+DevOps / Cloud Engineer,IT,development,0.067941
+DevOps / Cloud Engineer,IT,amazon web services,0.050464
+Finance Consultant / Systems,Finance,accounting,0.720715
+Finance Consultant / Systems,Finance,excel,0.575376
+Finance Consultant / Systems,Finance,financial reporting,0.48152
+Finance Consultant / Systems,Finance,independence,0.121065
+Finance Consultant / Systems,Finance,sap,0.097026
+Finance Consultant / Systems,Finance,ms office,0.074579
+Finance Consultant / Systems,Finance,accounts receivable,0.059876
+Finance Consultant / Systems,Finance,accounts payable,0.058358
+Finance Consultant / Systems,Finance,general ledger,0.035138
+Finance Consultant / Systems,Finance,fixed assets,0.017241
+Finance Consultant / Systems,Finance,business requirements,0.013771
+Finance Manager,Finance,accounting,0.720715
+Finance Manager,Finance,excel,0.575376
+Finance Manager,Finance,financial reporting,0.48152
+Finance Manager,Finance,financial modeling,0.321564
+Finance Manager,Finance,analytics,0.116877
+Finance Manager,Finance,financial systems,0.08118
+Finance Manager,Finance,ms office,0.074579
+Finance Manager,Finance,powerpoint,0.065105
+Finance Manager,Finance,cost analysis,0.056231
+Finance Manager,Finance,strategic insights,0.026794
+Finance Manager,Finance,sales forecasting,0.026545
+Finance Manager,Finance,financial decision,0.02119
+Financial Analyst,Finance,accounting,0.720715
+Financial Analyst,Finance,excel,0.575376
+Financial Analyst,Finance,financial reporting,0.48152
+Financial Analyst,Finance,financial modeling,0.321564
+Financial Analyst,Finance,structured query language,0.150487
+Financial Analyst,Finance,power bi,0.106725
+Financial Analyst,Finance,sap,0.097026
+Financial Analyst,Finance,ms office,0.074579
+Financial Analyst,Finance,variance analysis,0.069452
+Financial Analyst,Finance,gaap,0.06765
+Financial Analyst,Finance,powerpoint,0.065105
+Financial Analyst,Finance,cost analysis,0.056231
+Financial Analyst,Finance,influence,0.044777
+Financial Analyst,Finance,cash flow analysis,0.03231
+Financial Analyst,Finance,sales forecasting,0.026545
+Financial Analyst,Finance,proactive,0.022871
+Financial Analyst,Finance,process management,0.022299
+Financial Analyst,Finance,budget,0.015107
+IT Manager / Architect,IT,python,0.615812
+IT Manager / Architect,IT,java,0.390992
+IT Manager / Architect,IT,security,0.223564
+IT Manager / Architect,IT,agile,0.096457
+IT Manager / Architect,IT,team leadership,0.057223
+IT Manager / Architect,IT,product management,0.056424
+IT Manager / Architect,IT,user research,0.043974
+IT Manager / Architect,IT,apis,0.02941
+IT Manager / Architect,IT,technical support,0.02251
+Investment / Portfolio Analyst,Finance,accounting,0.720715
+Investment / Portfolio Analyst,Finance,excel,0.575376
+Investment / Portfolio Analyst,Finance,financial modeling,0.321564
+Investment / Portfolio Analyst,Finance,marketing,0.217584
+Investment / Portfolio Analyst,Finance,independence,0.121065
+Investment / Portfolio Analyst,Finance,compliance,0.111606
+Investment / Portfolio Analyst,Finance,relationship management,0.103583
+Investment / Portfolio Analyst,Finance,project finance,0.086449
+Investment / Portfolio Analyst,Finance,financial systems,0.08118
+Investment / Portfolio Analyst,Finance,variance analysis,0.069452
+Investment / Portfolio Analyst,Finance,banking,0.063297
+Investment / Portfolio Analyst,Finance,due diligence,0.033049
+Investment / Portfolio Analyst,Finance,credit analysis,0.030712
+Investment / Portfolio Analyst,Finance,commercial loans,0.018043
+Investment / Portfolio Analyst,Finance,transaction management,0.013684
+Investment / Portfolio Analyst,Finance,documentation review,0.013684
+Investment / Portfolio Analyst,Finance,job portfolio,0.011789
+Investment / Portfolio Analyst,Finance,loan documentation,0.00776
+ML / AI Engineer,IT,python,0.615812
+ML / AI Engineer,IT,azure,0.229764
+ML / AI Engineer,IT,machine learning,0.225522
+ML / AI Engineer,IT,security,0.223564
+ML / AI Engineer,IT,data science,0.185189
+ML / AI Engineer,IT,statistics,0.161682
+ML / AI Engineer,IT,visualization,0.159123
+ML / AI Engineer,IT,deep learning,0.124979
+ML / AI Engineer,IT,system design,0.081084
+ML / AI Engineer,IT,statistical,0.063995
+ML / AI Engineer,IT,tensorflow,0.058768
+ML / AI Engineer,IT,research methods,0.057125
+ML / AI Engineer,IT,amazon web services,0.050464
+ML / AI Engineer,IT,algorithm design,0.043993
+ML / AI Engineer,IT,natural language extraction,0.02547
+ML / AI Engineer,IT,ai strategy,0.024585
+ML / AI Engineer,IT,computer vision,0.023658
+ML / AI Engineer,IT,model deployment,0.021179
+ML / AI Engineer,IT,keras,0.017671
+ML / AI Engineer,IT,pytorch,0.014795
+ML / AI Engineer,IT,scalability,0.013626
+ML / AI Engineer,IT,statistician,0.006999
+ML / AI Engineer,IT,deepelearning,0.006999
+ML / AI Engineer,IT,artificial intelligence ai,0.006999
+ML / AI Engineer,IT,ai architecture,0.006687
+QA Engineer,IT,python,0.615812
+QA Engineer,IT,java,0.390992
+QA Engineer,IT,git,0.334606
+QA Engineer,IT,jenkins,0.107708
+QA Engineer,IT,test automation,0.093631
+QA Engineer,IT,testing,0.079443
+QA Engineer,IT,junit,0.030951
+QA Engineer,IT,selenium,0.014437
+QA Engineer,IT,performance testing,0.013584
+QA Engineer,IT,pytest,0.008143
+QA Engineer,IT,webdriver,0.00738
+QA Engineer,IT,testing frameworks,0.00738
+QA Engineer,IT,testng,0.006872
+QA Engineer,IT,agile testing,0.006872
+Risk / Audit Analyst,Finance,accounting,0.720715
+Risk / Audit Analyst,Finance,excel,0.575376
+Risk / Audit Analyst,Finance,compliance,0.111606
+Risk / Audit Analyst,Finance,investment,0.040981
+Risk / Audit Analyst,Finance,financial operations,0.034173
+Risk / Audit Analyst,Finance,valuation,0.031203
+Risk / Audit Analyst,Finance,client interaction,0.013657
+Risk / Audit Analyst,Finance,strategic finance,0.013518
+Risk / Audit Analyst,Finance,credibility,0.01332
+Risk / Audit Analyst,Finance,trading agreements,0.007687
+Risk / Audit Analyst,Finance,legal drafting,0.007657
+Risk / Audit Analyst,Finance,saas experience,0.007564
+Risk / Audit Analyst,Finance,aviation finance,0.006872
+Risk / Audit Analyst,Finance,equity swaps,0.006872
+Risk / Audit Analyst,Finance,client focus,0.006872
+Risk / Audit Analyst,Finance,purchase and sale transactions,0.006872
+Risk / Audit Analyst,Finance,academic performance,0.006872
+Risk / Audit Analyst,Finance,isda master agreement,0.006872
+Risk / Audit Analyst,Finance,regulatory knowledge,0.00677
+Risk / Audit Analyst,Finance,consumer protection regulations,0.00677
+Risk / Audit Analyst,Finance,economic frameworks,0.006617
+Risk / Audit Analyst,Finance,non recourse portfolio financing,0.006559
+Risk / Audit Analyst,Finance,pricing tools,0.006559
+Risk / Audit Analyst,Finance,mezzanine financing,0.006559
+Risk / Audit Analyst,Finance,commercial awareness,0.006559
+Security Engineer,IT,java,0.390992
+Security Engineer,IT,security,0.223564
+Security Engineer,IT,cyber defense,0.044709
+Security Engineer,IT,firewalls,0.035261
+Security Engineer,IT,audit,0.030831
+Security Engineer,IT,penetration test,0.026008
+Security Engineer,IT,vulnerability scanning,0.017077
+Security Engineer,IT,ips,0.014167
+Security Engineer,IT,ids,0.014167
+Security Engineer,IT,net,0.010506
+Security Engineer,IT,static analysis,0.005148
+Software Engineer,IT,python,0.615812
+Software Engineer,IT,java,0.390992
+Software Engineer,IT,git,0.334606
+Software Engineer,IT,javascript,0.241296
+Software Engineer,IT,structured query language,0.150487
+Software Engineer,IT,design,0.142094
+Software Engineer,IT,data structure,0.132627
+Software Engineer,IT,react,0.078686
+Software Engineer,IT,debugging,0.072197
+Software Engineer,IT,development,0.067941
+Software Engineer,IT,cascading style sheets,0.039622
+Software Engineer,IT,angular,0.038257
+Software Engineer,IT,hypertext markup language,0.037709
+Software Engineer,IT,apis,0.02941
+Software Engineer,IT,node js,0.007647
+UI / UX Designer,IT,design,0.142094
+UI / UX Designer,IT,testing,0.079443
+UI / UX Designer,IT,user experience,0.067194
+UI / UX Designer,IT,prototyping,0.049342
+UI / UX Designer,IT,user research,0.043974
+UI / UX Designer,IT,wireframing,0.037897
+UI / UX Designer,IT,adobe,0.028631
+UI / UX Designer,IT,graphics,0.026774
+UI / UX Designer,IT,figma,0.022063
+UI / UX Designer,IT,interaction design,0.020967
+UI / UX Designer,IT,usability,0.016971
+UI / UX Designer,IT,ui design principles,0.0119
+UI / UX Designer,IT,video editing animation,0.010431
+Web / Mobile Developer,IT,design,0.142094
+Web / Mobile Developer,IT,prototyping,0.049342
+Web / Mobile Developer,IT,wireframing,0.037897
+Web / Mobile Developer,IT,adobe,0.028631
+Web / Mobile Developer,IT,figma,0.022063
+Web / Mobile Developer,IT,storyboarding,0.013278
+Web / Mobile Developer,IT,motion graphics,0.007162
+Web / Mobile Developer,IT,visual effects,0.007162
+Web / Mobile Developer,IT,blender,0.007162
+Web / Mobile Developer,IT,maya,0.007162
